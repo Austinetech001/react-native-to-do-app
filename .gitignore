@@ -41,3 +41,10 @@ example
 # generated native folders
 /ios
 /android
+
+.env
+.env.*
+!.env.example
+
+assets/images/fiverr-profile.png
+assets/images/fiverr-profile2.png
