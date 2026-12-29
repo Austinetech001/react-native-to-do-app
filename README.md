@@ -54,3 +54,15 @@ GitHub: https://github.com/Austinetech001
 ---
 
 Built as part of my React Native learning journey.
+
+
+## Screenshots
+
+### All Tasks
+![All Tasks](assets/screenshots/all-tasks.png)
+
+### Pending Tasks
+![Pending Tasks](assets/screenshots/pending-tasks.png)
+
+### Completed Tasks
+![Completed Tasks](assets/screenshots/completed-tasks.png)
